@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "page-agent-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/pageAgent/PageAgentWebPart.js",
+          "manifest": "./src/webparts/pageAgent/PageAgentWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PageAgentWebPartStrings": "lib/webparts/pageAgent/loc/{locale}.js"
+  }
+}

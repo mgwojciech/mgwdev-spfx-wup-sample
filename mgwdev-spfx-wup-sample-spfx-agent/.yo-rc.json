@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.16.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "mgwdev-spfx-wup-sample-spfx-agent",
+    "libraryId": "55ecdc1a-89a0-44f2-8224-f04b2fac2da0",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "mgwdev-spfx-wup-sample-spfx-agent",
+    "solutionShortDescription": "mgwdev-spfx-wup-sample-spfx-agent description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.16.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "mgwdev-spfx-wup-sample-spfx-news",
+    "libraryId": "2fc4b79e-0e0c-459d-80af-13c20194e200",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "mgwdev-spfx-wup-sample-spfx-news",
+    "solutionShortDescription": "mgwdev-spfx-wup-sample-spfx-news description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

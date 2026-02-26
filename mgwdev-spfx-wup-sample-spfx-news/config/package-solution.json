@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "mgwdev-spfx-wup-sample-spfx-news-client-side-solution",
+    "id": "2fc4b79e-0e0c-459d-80af-13c20194e200",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "mgwdev-spfx-wup-sample-spfx-news description"
+      },
+      "longDescription": {
+        "default": "mgwdev-spfx-wup-sample-spfx-news description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "mgwdev-spfx-wup-sample-spfx-news Feature",
+        "description": "The feature that activates elements of the mgwdev-spfx-wup-sample-spfx-news solution.",
+        "id": "462ecb95-0c94-4499-8c83-d3829c0b866f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/mgwdev-spfx-wup-sample-spfx-news.sppkg"
+  }
+}
